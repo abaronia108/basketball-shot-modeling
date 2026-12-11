@@ -27,8 +27,6 @@ Logistic regression reached **60.60%** test accuracy using context features and 
 | 11 | Remove shot distance from run 9 | [32] | 0.6719 | 58.32% | 0.603 | 385 |
 | 12 | Remove game clock, period, dribbles, and touch time together from run 9 | [32] | 0.6583 | 61.12% | 0.632 | 289 |
 
-*The appendix records 0.6166 for run 3. This value is substantially below neighboring runs and has not been independently verified.*
-
 Run 9 is the reference for all three feature-removal comparisons. Relative to its 61.39% accuracy, removing shot distance cost **3.07 percentage points**, removing defender distance cost **0.66**, and removing the four clock and possession features together cost **0.27**. The last comparison measures their combined contribution.
 
 ## Distance-specific experiments
