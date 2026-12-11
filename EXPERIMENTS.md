@@ -47,10 +47,9 @@ Each model was trained and evaluated within its shooting range. Run 13 used one 
 
 Including defender distance raised test ROC-AUC by **0.046**, **0.024**, **0.011**, and **0.003** across the four ranges, respectively. Beyond 22 feet, both versions had 64.42% accuracy. Comparing within each range matters because the proportion of made shots varies with distance.
 
-## Post-course extensions
+## Hidden-layer visualization
 
-- **Shooter embeddings.** The context model was extended with a shooter-ID input. A three-dimensional embedding with 20% dropout reached 61.26% test accuracy. A one-dimensional run reached 61.44% with a reported validation loss of 0.65376, close to run 1’s rounded 0.6538. In the ten-dimensional run, training loss continued to fall after validation loss reached its minimum around the second epoch.
-- **Hidden-layer visualization.** The course PCA compared inputs and hidden activations. A subsequent t-SNE analysis fitted separate maps of the scaled inputs and 32 hidden activations for the same 3,000 validation shots. Each map was displayed by shooting range and colored by nearest-defender distance. A local color gradient was visible in the hidden representation for the >5–15 ft group. The paired ablations above quantify the predictive value of that feature.
+The t-SNE analysis fitted separate maps of the scaled inputs and 32 hidden activations for the same 3,000 validation shots. Each map was displayed by shooting range and colored by nearest-defender distance. A local color gradient was visible in the hidden representation for the >5–15 ft group. The paired ablations above quantify the predictive value of that feature.
 
 ## Interpretation notes
 
